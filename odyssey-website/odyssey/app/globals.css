@@ -1,0 +1,38 @@
+:root{--navy:#06141f;--aqua:#4fd1c5;--sky:#38bdf8;--foam:#f4fbff;--gold:#f5b544;--mute:#a9c4d1}
+*{box-sizing:border-box;margin:0;padding:0}
+html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!important}
+body{background:var(--navy);color:var(--foam);font:400 17px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3,h4{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;line-height:1.1}
+a{color:inherit}img{max-width:100%;display:block}
+.bg{position:fixed;inset:0;z-index:0;background:linear-gradient(180deg,#0b2a3d,#06141f 70%);background-size:100% 200%;animation:drift 14s ease-in-out infinite alternate}
+@keyframes drift{to{background-position:0 100%}}
+.bg canvas{position:absolute;inset:0}
+.nav,main,footer{position:relative;z-index:1}
+.nav{position:fixed;top:0;left:0;right:0;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:calc(10px + env(safe-area-inset-top,0px)) 20px 10px;background:linear-gradient(rgba(6,20,31,.8),rgba(6,20,31,0));backdrop-filter:blur(6px)}
+.logos{display:flex;gap:10px}.badge{background:#fff;border-radius:10px;padding:4px 10px;display:flex}.badge img{height:32px;width:auto}
+.nav nav{display:flex;align-items:center;gap:22px;font-size:15px}.nav nav a{text-decoration:none;color:var(--mute)}.nav nav a:hover{color:var(--foam)}
+.btn{display:inline-block;background:var(--foam);color:var(--navy)!important;font-weight:600;padding:14px 30px;border-radius:999px;text-decoration:none;border:0;cursor:pointer;font-size:16px;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}.btn.small{padding:8px 18px;font-size:14px}.btn:disabled{opacity:.6}
+:focus-visible{outline:2px solid var(--aqua);outline-offset:3px}
+.hero{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:18px;padding:110px 20px 60px}
+.hero-logo{width:min(760px,92vw);mix-blend-mode:screen}
+.lead{font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(22px,3.4vw,32px)}.meta{color:var(--mute)}
+.scroll-hint{margin-top:30px;color:var(--mute);font-size:14px}
+section.s{max-width:980px;margin:0 auto;padding:90px 20px}
+.s>h2{font-size:clamp(36px,6vw,60px);margin-bottom:12px}.s>.intro{color:var(--mute);max-width:56ch;margin-bottom:36px}
+.card{background:rgba(6,20,31,.58);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:22px}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}.card h3,.card h4{font-size:26px;margin-bottom:6px}.card p{color:var(--mute)}
+.voyage{position:relative}.day{margin-bottom:54px}.day h3{font-size:40px}.day .sub{color:var(--gold);margin-bottom:22px}
+.day ol{list-style:none;display:grid;gap:14px;position:relative;margin-left:26px}
+.route{position:absolute;left:34px;top:150px;bottom:60px;width:2px;background:linear-gradient(var(--aqua),var(--gold));transform-origin:top;opacity:.7}
+.day li{position:relative}.day li::before{content:'';position:absolute;left:-26px;top:30px;width:11px;height:11px;border-radius:50%;background:var(--aqua);box-shadow:0 0 12px var(--aqua)}
+.day li.break{opacity:.75}.day li.break::before{background:var(--gold)}
+.time{font-size:14px;color:var(--aqua)}.day h4{font-size:26px}.day b{font-family:Inter,sans-serif;font-size:14px;color:var(--gold);margin-right:8px}
+details{border-bottom:1px solid rgba(255,255,255,.14);padding:16px 0}summary{cursor:pointer;font-weight:500;font-size:18px}details p{color:var(--mute);margin-top:8px}
+form{display:grid;gap:14px;max-width:560px}label{display:grid;gap:6px;font-size:15px;color:var(--mute)}
+input,select,textarea{font:inherit;color:var(--foam);background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.2);border-radius:12px;padding:12px 14px;width:100%}
+.err{color:#ffb4a8}.ok{color:var(--aqua)}.hp{position:absolute;left:-9999px}
+footer{padding:50px 20px 70px;text-align:center;color:var(--mute);font-size:14px}footer .logos{justify-content:center;margin-bottom:14px}
+.admin{max-width:900px;margin:0 auto;padding:40px 20px;position:relative;z-index:1}.admin h1{margin-bottom:16px}.admin section{margin-bottom:26px}.row{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px;align-items:center}.row input,.row select{width:auto;flex:1;min-width:120px}
+@media(max-width:640px){.nav nav a:not(.btn){display:none}.route{left:22px}.day ol{margin-left:14px}}
+@media(prefers-reduced-motion:reduce){.bg{animation:none}.btn{transition:none}}

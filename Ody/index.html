@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#d8eff4">
+  <title>Beyond the Horizon — A Founder's Voyage</title>
+  <meta name="description" content="Two days. A crew. A voyage through the real challenges of building something new.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="loader" id="loader">
+    <div class="loader-sky"><span class="loader-cloud cloud-a"></span><span class="loader-cloud cloud-b"></span></div>
+    <div class="loader-title"><small>A TWO-DAY FOUNDERS' VOYAGE</small><h1>Beyond the Horizon<span>.</span></h1><p>Every great venture begins in unknown waters.</p></div>
+    <div class="loader-sea"><div class="loader-wave wave-one"></div><div class="loader-wave wave-two"></div><div class="loader-ship">⛵</div></div>
+    <div class="loader-progress"><span id="loaderBar"></span></div>
+  </div>
+  <div class="wipe" id="wipe"><div class="wipe-water"></div></div>
+  <header class="nav">
+    <a class="wordmark" href="#top"><span class="mark">BH</span><span>BEYOND THE<br><b>HORIZON</b></span></a>
+    <nav><a href="#voyage">The voyage</a><a href="#fieldnotes">The hurdles</a><a href="#register">Join the crew</a></nav>
+    <a class="nav-cta" href="#register">Set sail <span>↗</span></a>
+  </header>
+  <main id="top">
+    <section class="hero">
+      <div class="hero-backdrop"></div>
+      <div class="hero-copy">
+        <div class="eyebrow"><i></i> TWO DAYS · ONE FOUNDERS' SIMULATION</div>
+        <h2>Make your way<br>to <em>what's next.</em></h2>
+        <p>A founder’s voyage through discovery, market currents, prototypes, pressure, and the decisions that turn an idea into something real.</p>
+        <a class="primary" href="#voyage">Enter the voyage <span>↓</span></a>
+        <div class="hero-foot"><span>SCROLL TO BEGIN</span><span class="rule"></span><span>THE OPEN SEA IS AHEAD</span></div>
+      </div>
+      <div class="hero-scene" aria-hidden="true">
+        <div class="hero-sun"></div><span class="cloud cloud-one"></span><span class="cloud cloud-two"></span>
+        <div class="hero-horizon"></div><div class="hero-sea"></div>
+        <div class="hero-ship-art"><div class="mast"></div><div class="sail sail-main"></div><div class="sail sail-front"></div><div class="hull"></div></div>
+        <div class="bird bird-a">⌁</div><div class="bird bird-b">⌁</div><span class="hero-coordinate">17° 23' N / OPEN WATER</span>
+      </div>
+    </section>
+
+    <section class="voyage" id="voyage">
+      <div class="voyage-sticky">
+        <div id="world" aria-label="Interactive 3D ocean voyage scene"></div>
+        <div class="scene-vignette"></div>
+        <div class="voyage-top"><div class="eyebrow light"><i></i> THE FOUNDER'S ROUTE</div><div class="progress-label"><span id="progressText">01</span><span class="progress-divider">/</span><span>08</span></div></div>
+        <div class="chapter-copy" aria-live="polite">
+          <div class="chapter-meta"><span id="chapterDay">DAY 01</span><span class="meta-dot">•</span><span id="chapterType">THE DEPARTURE</span></div>
+          <h2 id="chapterTitle">Leave the<br><em>harbour.</em></h2>
+          <p id="chapterDescription">Every venture starts with a question. Find your crew, choose your roles, and set a direction before the coastline disappears.</p>
+          <div class="chapter-bottom"><span id="chapterTime">08:30 — 09:30</span><span class="chapter-dash"></span><span id="chapterIndex">LANDMARK 01</span></div>
+        </div>
+        <div class="scroll-instruction"><span class="scroll-wheel">↕</span><span>KEEP SCROLLING<br>TO SAIL FORWARD</span></div>
+        <div class="scene-coordinates" id="sceneCoordinates">OPEN WATER · 01</div>
+        <div class="voyage-end" id="voyageEnd"><span>LAND A DIFFERENT PERSON</span><b>The horizon is only the beginning.</b><a href="#fieldnotes">Explore the hurdles ↓</a></div>
+      </div>
+    </section>
+
+    <section class="fieldnotes" id="fieldnotes">
+      <div class="fieldnotes-head"><div class="eyebrow"><i></i> WHEN THE WEATHER TURNS</div><h2>Two days.<br><em>Uncharted waters.</em></h2><p>The plan is only the start. Your crew must adapt when the world stops cooperating.</p></div>
+      <article class="hurdle-card storm-card">
+        <div class="hurdle-art storm-art"><span class="storm-cloud">☁</span><span class="lightning">ϟ</span><span class="tiny-boat">⛵</span><span class="rain rain-one"></span><span class="rain rain-two"></span><span class="rain rain-three"></span></div>
+        <div class="hurdle-copy"><span>DAY 01 / HURDLE ROUND</span><h3>Weather the storm.</h3><p>A budget cut, a supplier gone, a deadline closing in. Decide what to protect, what to change, and what to let go.</p></div>
+      </article>
+      <article class="hurdle-card creature-card">
+        <div class="hurdle-art creature-art"><div class="creature-eye"></div><div class="creature-head"></div><div class="creature-fin"></div><span class="bubble bubble-a"></span><span class="bubble bubble-b"></span><span class="bubble bubble-c"></span><div class="deep-water"></div></div>
+        <div class="hurdle-copy"><span>DAY 02 / HURDLE ROUND</span><h3>Face the unknown.</h3><p>A new competitor enters the waters and your customer changes course. Find a smarter route instead of fighting the current.</p></div>
+      </article>
+    </section>
+
+    <section class="closing" id="register">
+      <div class="closing-sun"></div><div class="closing-water"></div>
+      <div class="closing-content"><div class="eyebrow light"><i></i> YOUR STORY STARTS HERE</div><h2>There's more<br><em>beyond.</em></h2><p>Bring your curiosity. Find your crew. Leave with a new way to build.</p><button class="primary light-button" id="registerBtn">Join the crew <span>↗</span></button><small>DEMO EXPERIENCE · NO DATA SENT TO A SERVER</small></div>
+      <div class="closing-ship">⛵</div>
+    </section>
+  </main>
+  <footer><a class="wordmark" href="#top"><span class="mark">BH</span><span>BEYOND THE<br><b>HORIZON</b></span></a><span>BUILT FOR THE BRAVE ENOUGH TO BEGIN.</span><span>© 2026 · EVENT DEMO</span></footer>
+
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-panel"><button class="modal-close" id="modalClose" aria-label="Close">×</button><div class="eyebrow"><i></i> CREW MANIFEST</div><h2 id="modalTitle">Join the <em>crew.</em></h2><p>Demo registration only. Your details stay in this browser session.</p>
+      <form id="registerForm"><label>Full name<input name="name" required placeholder="Your name"></label><label>College email<input name="email" type="email" required placeholder="you@college.edu"></label><label>College / institution<input name="college" required placeholder="Your institution"></label><button class="primary" type="submit">Save demo entry <span>↗</span></button><div id="formMessage" role="status"></div></form>
+    </div>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

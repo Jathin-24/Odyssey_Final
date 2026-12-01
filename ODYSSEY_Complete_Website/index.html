@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#061526" />
+  <meta name="description" content="ODYSSEY by KITS E-Cell — explore real-world problems, experiment with ideas, and discover the entrepreneur within." />
+  <meta property="og:title" content="ODYSSEY — The Unknown Is Yours to Explore" />
+  <meta property="og:description" content="An ocean of possibilities. A journey from curiosity to creation." />
+  <meta property="og:type" content="website" />
+  <title>ODYSSEY — The Unknown Is Yours to Explore</title>
+  <link rel="icon" href="assets/compass.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="ambient" aria-hidden="true">
+    <div class="ambient-glow"></div><div class="light-ray ray-one"></div><div class="light-ray ray-two"></div>
+    <canvas id="particles"></canvas>
+    <div class="noise"></div>
+  </div>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Odyssey home">
+      <img src="assets/compass.svg" alt="" width="34" height="34" />
+      <span class="brand-text">ODYSSEY<span class="brand-sub">KITS E-CELL</span></span>
+    </a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="site-nav"><span></span><span></span></button>
+    <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+      <a href="#expedition">The Expedition</a><a href="#challenges">Challenges</a><a href="#about">Why Odyssey?</a>
+      <a class="nav-cta" href="#register">Join the Expedition <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero section-shell" id="top">
+      <div class="hero-copy">
+        <div class="eyebrow reveal"><span class="status-dot"></span> KITS E-CELL PRESENTS <span class="eyebrow-line"></span> AN ENTREPRENEURSHIP EXPERIENCE</div>
+        <h1 class="reveal delay-1">THE UNKNOWN<br>IS YOURS TO <span class="text-gradient">EXPLORE.</span></h1>
+        <p class="hero-description reveal delay-2">Every great venture begins beyond familiar waters. Discover real-world problems, challenge assumptions, and turn curiosity into ideas at <strong>ODYSSEY</strong>.</p>
+        <div class="hero-actions reveal delay-3">
+          <a class="button button-primary" href="#register">Begin Your Journey <span aria-hidden="true">↗</span></a>
+          <a class="button button-ghost" href="#expedition"><span class="play-icon" aria-hidden="true">↓</span> Explore the Expedition</a>
+        </div>
+        <div class="hero-footnote reveal delay-3"><span class="tiny-cross">✳</span> FOR THE CURIOUS. THE COURAGEOUS. THE CREATORS.</div>
+      </div>
+      <div class="hero-visual reveal delay-2" aria-label="Illustration of a glowing ocean horizon" role="img">
+        <div class="orbit orbit-outer"></div><div class="orbit orbit-inner"></div>
+        <div class="moon"></div>
+        <div class="horizon-glow"></div>
+        <div class="sea sea-back"></div><div class="sea sea-mid"></div><div class="sea sea-front"></div>
+        <div class="route route-a"></div><div class="route route-b"></div>
+        <div class="compass-float"><img src="assets/compass.svg" alt="" /></div>
+        <div class="visual-caption"><span>FIELD NOTES / 001</span><span>BEYOND THE HORIZON</span></div>
+      </div>
+      <div class="hero-scroll"><span class="scroll-line"></span> SCROLL TO DESCEND</div>
+      <div class="hero-index">01 <span>/</span> 05</div>
+    </section>
+
+    <section class="intro section-shell" id="about">
+      <div class="section-kicker reveal"><span>01</span> / THE CALL OF THE UNKNOWN</div>
+      <div class="intro-grid">
+        <h2 class="reveal">The next big idea<br>might be <em>under the surface.</em></h2>
+        <div class="intro-copy reveal delay-1">
+          <p>Innovation doesn't begin with all the answers. It begins with a better question — a problem worth understanding, a person worth listening to, and the courage to try something new.</p>
+          <p>ODYSSEY invites students to look beyond the obvious, investigate real-world challenges, and explore how thoughtful ideas can become meaningful solutions.</p>
+          <a class="text-link" href="#expedition">Chart your course <span>↗</span></a>
+        </div>
+      </div>
+      <div class="signal-line"><span></span><span></span><span></span><span></span><span></span></div>
+    </section>
+
+    <section class="expedition section-shell" id="expedition">
+      <div class="section-kicker reveal"><span>02</span> / YOUR EXPEDITION MAP</div>
+      <div class="section-heading-row">
+        <h2 class="reveal">Five markers.<br><em>One new perspective.</em></h2>
+        <p class="section-side-copy reveal delay-1">Every meaningful journey starts with observation. Follow the route from a question to a possibility.</p>
+      </div>
+      <div class="map-wrap">
+        <div class="map-route" aria-hidden="true"><span class="route-progress"></span></div>
+        <article class="checkpoint reveal" tabindex="0">
+          <div class="checkpoint-marker"><span>01</span><i></i></div>
+          <div class="checkpoint-card"><span class="card-label">ORIENT</span><h3>Find Your Bearings</h3><p>Explore entrepreneurial thinking and learn to spot opportunities hidden in everyday problems.</p><span class="card-coordinates">N 01° / BEGIN HERE</span></div>
+        </article>
+        <article class="checkpoint reveal delay-1" tabindex="0">
+          <div class="checkpoint-marker"><span>02</span><i></i></div>
+          <div class="checkpoint-card"><span class="card-label">INVESTIGATE</span><h3>Discover the Unknown</h3><p>Look closer, understand people, question assumptions, and uncover what really needs solving.</p><span class="card-coordinates">N 02° / ASK BETTER QUESTIONS</span></div>
+        </article>
+        <article class="checkpoint reveal" tabindex="0">
+          <div class="checkpoint-marker"><span>03</span><i></i></div>
+          <div class="checkpoint-card"><span class="card-label">EXPERIMENT</span><h3>Build Beyond the Waves</h3><p>Explore possible solutions, test your thinking, and shape ideas around real needs.</p><span class="card-coordinates">N 03° / MAKE IT TANGIBLE</span></div>
+        </article>
+        <article class="checkpoint reveal delay-1" tabindex="0">
+          <div class="checkpoint-marker"><span>04</span><i></i></div>
+          <div class="checkpoint-card"><span class="card-label">ADAPT</span><h3>Navigate the Storm</h3><p>Work through uncertainty, learn from feedback, and see why a strong idea must keep evolving.</p><span class="card-coordinates">N 04° / LEARN & ITERATE</span></div>
+        </article>
+        <article class="checkpoint reveal" tabindex="0">
+          <div class="checkpoint-marker"><span>05</span><i></i></div>
+          <div class="checkpoint-card"><span class="card-label">DISCOVER</span><h3>Reach New Horizons</h3><p>Bring your perspective together and leave with new questions, connections, and possibilities.</p><span class="card-coordinates">N 05° / THE JOURNEY CONTINUES</span></div>
+        </article>
+      </div>
+      <p class="map-note"><span class="status-dot"></span> EXPEDITION ROUTE / EXPERIENCE DETAILS WILL BE ANNOUNCED BY THE ORGANIZERS</p>
+    </section>
+
+    <section class="obstacles section-shell" id="challenges">
+      <div class="section-kicker reveal"><span>03</span> / THE DEEP END</div>
+      <div class="obstacle-heading">
+        <h2 class="reveal">Big ideas don't sail<br>in <em>straight lines.</em></h2>
+        <p class="reveal delay-1">The best way to learn entrepreneurship is to meet the uncertainty head-on. These are the questions every builder learns to navigate.</p>
+      </div>
+      <div class="obstacle-grid">
+        <article class="obstacle-card reveal"><div class="obstacle-icon icon-radar" aria-hidden="true"><span></span><span></span><span></span></div><span class="card-label">OBSTACLE 01</span><h3>Find the real problem</h3><p>Look beyond assumptions. Understand who struggles, why it matters, and what is currently missing.</p><span class="card-arrow">↗</span></article>
+        <article class="obstacle-card reveal delay-1"><div class="obstacle-icon icon-current" aria-hidden="true"><span></span><span></span><span></span></div><span class="card-label">OBSTACLE 02</span><h3>Test your assumptions</h3><p>Move from “I think” to “I learned.” Seek evidence, listen to people, and improve your approach.</p><span class="card-arrow">↗</span></article>
+        <article class="obstacle-card reveal delay-2"><div class="obstacle-icon icon-beacon" aria-hidden="true"><span></span><span></span><span></span></div><span class="card-label">OBSTACLE 03</span><h3>Make an idea useful</h3><p>Explore practical solutions and learn how to shape an idea around a genuine need.</p><span class="card-arrow">↗</span></article>
+      </div>
+    </section>
+
+    <section class="manifesto section-shell">
+      <div class="manifesto-orb" aria-hidden="true"><div class="orb-ring"></div><div class="orb-core"></div><div class="orb-spark">✳</div></div>
+      <div class="manifesto-copy reveal">
+        <div class="section-kicker"><span>04</span> / A NOTE TO THE EXPLORERS</div>
+        <h2>You don't need to know<br>the whole ocean.<br><em>Just take the first step.</em></h2>
+        <p>Bring your curiosity. Bring your questions. Bring the idea you haven't figured out yet. The rest begins when you decide to explore.</p>
+        <a class="button button-primary" href="#register">I'm Ready to Explore <span>↗</span></a>
+      </div>
+    </section>
+
+    <section class="register-section section-shell" id="register">
+      <div class="register-panel">
+        <div class="register-art" aria-hidden="true"><div class="register-rings"></div><img src="assets/compass.svg" alt="" /></div>
+        <div class="register-copy">
+          <div class="section-kicker"><span>05</span> / YOUR NEXT CHAPTER</div>
+          <h2>The horizon<br>is <em>calling.</em></h2>
+          <p>Ready to explore? Register your interest and take the first step toward the ODYSSEY experience.</p>
+          <a class="button button-primary button-large" id="register-link" href="#registration-details">Register for ODYSSEY <span>↗</span></a>
+          <p class="register-note">Registration destination must be connected by the event organizers before launch.</p>
+        </div>
+      </div>
+      <div class="registration-details" id="registration-details">
+        <div><span class="detail-label">ORGANIZED BY</span><strong>KITS E-CELL</strong></div>
+        <div><span class="detail-label">VENUE</span><strong>KITS, Guntur</strong></div>
+        <div><span class="detail-label">DATE & TIME</span><strong>To be announced</strong></div>
+      </div>
+    </section>
+
+    <section class="final-cta section-shell">
+      <div class="final-stars" aria-hidden="true">✳ <span>·</span> ✧ <span>·</span> ✳</div>
+      <p class="eyebrow">THE OCEAN IS BIG. SO IS YOUR POTENTIAL.</p>
+      <h2>Explore. Experiment. <em>Evolve.</em></h2>
+      <a class="text-link" href="#top">Return to the surface ↑</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#top"><img src="assets/compass.svg" alt="" width="28" height="28" /><span class="brand-text">ODYSSEY<span class="brand-sub">KITS E-CELL</span></span></a>
+    <p>Made for the curious minds who dare to explore.</p>
+    <span class="footer-code">O / 001 · THE EXPEDITION BEGINS</span>
+  </footer>
+  <a class="mobile-register" href="#register">Register for ODYSSEY <span>↗</span></a>
+  <script src="script.js"></script>
+</body>
+</html>

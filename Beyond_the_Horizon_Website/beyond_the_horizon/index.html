@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#eaf8ff" />
+  <title>Beyond the Horizon — The Founders' Voyage</title>
+  <meta name="description" content="A two-day founder's journey across uncertainty, discovery, building, and pitching." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-loader" id="pageLoader" aria-label="Loading Beyond the Horizon">
+    <div class="loader-sky"></div>
+    <div class="loader-copy"><span class="eyebrow">PREPARING YOUR VOYAGE</span><h2>Beyond the Horizon<span>.</span></h2><p>Finding our way to what’s next.</p></div>
+    <div class="loader-ocean"><div class="loader-wave wave-a"></div><div class="loader-wave wave-b"></div>
+      <svg class="loader-ship" viewBox="0 0 180 110" aria-hidden="true"><path d="M24 76 L150 76 L129 98 L48 98 Z" fill="#103e58"/><path d="M83 14 L83 72 L38 72 Z" fill="#fff8e8"/><path d="M91 24 L91 72 L139 72 Z" fill="#f7b76b"/><path d="M79 10 L79 76" stroke="#103e58" stroke-width="5" stroke-linecap="round"/><path d="M18 103 Q39 95 60 103 T102 103 T144 103 T180 103" fill="none" stroke="#fff" stroke-width="3" opacity=".9"/></svg>
+    </div>
+    <div class="loader-progress"><span id="loaderProgress"></span></div>
+  </div>
+
+  <div class="transition-cover" id="transitionCover" aria-hidden="true">
+    <div class="transition-sky"></div><div class="transition-water"></div>
+    <svg class="transition-ship" viewBox="0 0 180 110" aria-hidden="true"><path d="M24 76 L150 76 L129 98 L48 98 Z" fill="#103e58"/><path d="M83 14 L83 72 L38 72 Z" fill="#fff8e8"/><path d="M91 24 L91 72 L139 72 Z" fill="#f7b76b"/><path d="M79 10 L79 76" stroke="#103e58" stroke-width="5" stroke-linecap="round"/></svg>
+  </div>
+
+  <header class="site-header">
+    <a href="#home" class="brand" data-nav="home" aria-label="Beyond the Horizon home"><span class="brand-mark">BH</span><span>BEYOND THE<br><b>HORIZON</b></span></a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="#journey" data-nav="journey">The journey</a><a href="#challenge" data-nav="challenge">The challenge</a><a href="#details" data-nav="details">Event details</a>
+    </nav>
+    <div class="header-actions"><button class="theme-toggle" id="themeToggle" aria-label="Toggle day and night theme"><span class="sun">☼</span><span class="moon">☾</span></button><a class="button button-small button-dark" href="#register" data-nav="register">Join the voyage <span>↗</span></a><button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button></div>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-grain"></div><div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> A TWO-DAY FOUNDERS' SIMULATION</div>
+        <h1>Great ventures<br>begin <em>beyond</em><br>the horizon<span class="period">.</span></h1>
+        <p class="hero-intro">An adventure in building what doesn’t exist yet. Navigate uncertainty, make hard calls, and turn a bold idea into a venture worth believing in.</p>
+        <div class="hero-actions"><a href="#journey" class="button button-dark" data-nav="journey">Explore the journey <span>↘</span></a><a href="#challenge" class="text-link" data-nav="challenge">How it works <span>→</span></a></div>
+        <div class="hero-proof"><div class="avatar-stack"><span>01</span><span>02</span><span>03</span></div><div><b>One crew. Two days. One bold idea.</b><small>Built for curious minds and brave builders.</small></div></div>
+      </div>
+      <div class="hero-art" aria-label="Illustration of a sailing ship crossing a blue ocean">
+        <div class="sun-disc"></div><div class="horizon-line"></div><span class="art-label label-top">UNKNOWN WATERS</span><span class="art-label label-bottom">YOUR NEXT CHAPTER AWAITS</span>
+        <svg class="hero-ship" viewBox="0 0 430 360" role="img" aria-label="Sailing ship">
+          <defs><linearGradient id="sail" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#fffdf5"/><stop offset="1" stop-color="#dceaf0"/></linearGradient><linearGradient id="hull" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#21556c"/><stop offset="1" stop-color="#092d43"/></linearGradient></defs>
+          <ellipse cx="226" cy="296" rx="152" ry="17" fill="#0b4461" opacity=".14"/>
+          <path d="M88 247 Q213 265 346 241 L310 286 Q217 309 137 279 Z" fill="url(#hull)"/>
+          <path d="M145 265 L310 265 L296 279 L159 279 Z" fill="#f3a75e"/>
+          <path d="M210 57 L210 249 L94 244 Z" fill="url(#sail)" stroke="#c5dce5" stroke-width="2"/>
+          <path d="M222 86 L222 249 L328 241 Z" fill="#f4b76e" stroke="#d9954f" stroke-width="2"/>
+          <path d="M203 49 L203 251" stroke="#123e55" stroke-width="8" stroke-linecap="round"/>
+          <path d="M198 51 L206 51" stroke="#123e55" stroke-width="12" stroke-linecap="round"/>
+          <path d="M205 55 L326 241" stroke="#17465d" stroke-width="2" opacity=".65"/>
+          <path d="M202 70 L97 241" stroke="#17465d" stroke-width="2" opacity=".45"/>
+          <path d="M70 300 Q105 285 141 300 T212 300 T283 300 T354 300 T424 300" fill="none" stroke="#fff" stroke-width="4" opacity=".8"/>
+          <path d="M44 319 Q82 305 120 319 T196 319 T272 319 T348 319 T424 319" fill="none" stroke="#fff" stroke-width="3" opacity=".6"/>
+          <circle cx="327" cy="103" r="3" fill="#fff"/><circle cx="348" cy="126" r="2" fill="#fff"/><circle cx="103" cy="110" r="2" fill="#fff"/>
+        </svg>
+        <div class="floating-note note-one"><span class="note-icon">↗</span><span><b>Find your bearings</b><small>Start with a question.</small></span></div>
+        <div class="floating-note note-two"><span class="note-icon note-amber">✦</span><span><b>Make it real</b><small>Build. Test. Adapt.</small></span></div>
+        <div class="hero-watermark">BH / 01</div>
+      </div>
+      <div class="hero-bottom"><span>SCROLL TO BEGIN</span><span class="scroll-line"></span><span>17° 23' N — UNKNOWN WATERS</span></div>
+    </section>
+
+    <section class="manifesto section" id="challenge">
+      <div class="section-kicker"><span>01</span> / THE CALL OF THE UNKNOWN</div>
+      <div class="manifesto-grid"><h2>Founders don't<br>get a <em>map.</em></h2><div class="manifesto-copy"><p>They get a problem, a crew, limited resources, and a world that keeps changing. <b>Beyond the Horizon</b> puts you in that seat.</p><p>Across two immersive days, your team will investigate a real-world challenge, test assumptions, build a solution, and pitch your venture while the conditions keep shifting.</p><a href="#journey" class="arrow-link" data-nav="journey">See the route <span>↗</span></a></div></div>
+      <div class="stat-row"><div><b>02</b><span>Days at sea</span></div><div><b>04<span class="stat-plus">+</span></b><span>Founder challenges</span></div><div><b>01</b><span>Venture to champion</span></div><div class="stat-note">THE SEA WON'T WAIT.<br>NEITHER SHOULD YOUR IDEA.</div></div>
+    </section>
+
+    <section class="journey section" id="journey">
+      <div class="journey-heading"><div><div class="section-kicker"><span>02</span> / YOUR ROUTE</div><h2>Every island<br>changes <em>you.</em></h2></div><div class="journey-aside"><p>This is not a straight line. Every stop brings a new constraint, a new decision, and a chance to rethink your course.</p><div class="day-switch" role="group" aria-label="Choose event day"><button class="day-button active" data-day="1">DAY 01 <span>Discovery</span></button><button class="day-button" data-day="2">DAY 02 <span>Delivery</span></button></div></div></div>
+      <div class="voyage-map" id="voyageMap">
+        <div class="map-sky"></div><div class="map-sun"></div><div class="map-moon"></div>
+        <svg class="map-contours" viewBox="0 0 1200 1050" preserveAspectRatio="none" aria-hidden="true"><path d="M-30 130 C230 10 350 280 590 200 S930 90 1230 220"/><path d="M-30 150 C230 30 350 300 590 220 S930 110 1230 240"/><path d="M-30 700 C230 580 350 850 590 770 S930 660 1230 790"/><path d="M-30 720 C230 600 350 870 590 790 S930 680 1230 810"/></svg>
+        <div class="map-route"></div>
+        <div class="map-ship" id="mapShip"><svg viewBox="0 0 90 70"><path d="M10 45 L80 45 L66 58 L25 58 Z" fill="#103e58"/><path d="M43 9 L43 43 L18 43 Z" fill="#fff8e8"/><path d="M48 15 L48 43 L72 43 Z" fill="#f7b76b"/><path d="M41 7 L41 47" stroke="#103e58" stroke-width="3"/></svg></div>
+        <article class="island island-1 active-island" data-stage="0" data-day="1"><div class="island-art island-palm"><span class="palm">♣</span><span class="rock"></span></div><div class="stage-tag">LANDMARK 01 <span>DAY ONE</span></div><h3>Harbour of Intent</h3><p>Form your crew, choose roles, and agree on the challenge worth pursuing.</p><div class="stage-meta"><span>08:30 – 09:30</span><span>CREW FORMATION</span></div></article>
+        <article class="island island-2" data-stage="1" data-day="1"><div class="island-art"><span class="palm palm-small">♣</span><span class="rock"></span><span class="flag">?</span></div><div class="stage-tag">LANDMARK 02 <span>DAY ONE</span></div><h3>Signal Island</h3><p>Talk to customers, separate assumptions from evidence, and find the signal in the noise.</p><div class="stage-meta"><span>09:30 – 11:30</span><span>DISCOVERY</span></div></article>
+        <article class="island island-3" data-stage="2" data-day="1"><div class="island-art"><span class="beacon">✦</span><span class="rock"></span></div><div class="stage-tag">LANDMARK 03 <span>DAY ONE</span></div><h3>Decision Reef</h3><p>Pick your target user, sharpen the problem, and make your first resource trade-off.</p><div class="stage-meta"><span>12:00 – 14:00</span><span>VALIDATION</span></div></article>
+        <article class="island island-4" data-stage="3" data-day="1"><div class="island-art"><span class="tent">⌂</span><span class="rock"></span></div><div class="stage-tag">LANDMARK 04 <span>DAY ONE</span></div><h3>Stormwatch Cove</h3><p>A curveball changes the conditions. Adapt your plan without losing the mission.</p><div class="stage-meta"><span>14:00 – 17:00</span><span>CRISIS ROUND</span></div></article>
+        <article class="island island-5" data-stage="4" data-day="2"><div class="island-art"><span class="workshop">▱</span><span class="rock"></span></div><div class="stage-tag">LANDMARK 05 <span>DAY TWO</span></div><h3>Builder's Bay</h3><p>Turn your strongest insight into a prototype people can understand and react to.</p><div class="stage-meta"><span>09:00 – 11:30</span><span>PROTOTYPING</span></div></article>
+        <article class="island island-6" data-stage="5" data-day="2"><div class="island-art"><span class="tower">⌁</span><span class="rock"></span></div><div class="stage-tag">LANDMARK 06 <span>DAY TWO</span></div><h3>Trade-Wind Pass</h3><p>Test the business model, refine your story, and prepare for tough questions.</p><div class="stage-meta"><span>12:00 – 14:00</span><span>BUSINESS MODEL</span></div></article>
+        <article class="island island-7" data-stage="6" data-day="2"><div class="island-art final-art"><span>✧</span><span class="rock"></span></div><div class="stage-tag">FINAL LANDMARK <span>DAY TWO</span></div><h3>Horizon Point</h3><p>Pitch your venture, reflect on the voyage, and celebrate the crew you became.</p><div class="stage-meta"><span>14:00 – 16:30</span><span>DEMO & PITCH</span></div></article>
+        <div class="map-caption"><span class="caption-coordinates">17° 23' N / 78° 29' E</span><b id="mapCaptionTitle">Your voyage begins here.</b><span id="mapCaptionText">Select a landmark to explore the next stage.</span></div>
+        <div class="map-legend"><span><i class="legend-dot"></i> YOUR ROUTE</span><span><i class="legend-star">✦</i> MILESTONE</span></div>
+      </div>
+      <div class="journey-footer"><span><b id="stageCount">01</b> / 07 LANDMARKS</span><div class="journey-controls"><button id="prevStage" aria-label="Previous landmark">←</button><button id="nextStage" aria-label="Next landmark">→</button></div><span class="journey-hint">SCROLL OR USE ARROWS TO SAIL</span></div>
+    </section>
+
+    <section class="curveball section">
+      <div class="curveball-visual"><div class="storm-orb"></div><div class="storm-lines"></div><div class="storm-card"><span class="storm-card-kicker">INCOMING TRANSMISSION</span><b>SUPPLY SHOCK</b><p>Your budget has been cut by 40%. A key supplier is unavailable. What changes first?</p><span class="signal">● LIVE CRISIS SIMULATION</span></div><span class="curveball-index">FIELD NOTE / 04</span></div>
+      <div class="curveball-copy"><div class="section-kicker"><span>03</span> / EXPECT THE UNEXPECTED</div><h2>Calm seas<br>don't make <em>captains.</em></h2><p>Real ventures rarely follow the plan. Throughout the simulation, your crew will face surprise events that test your judgement, communication, resilience, and ability to make decisions with imperfect information.</p><ul class="feature-list"><li><span>01</span><div><b>Resource constraints</b><small>Make more progress with less.</small></div></li><li><span>02</span><div><b>Market shifts</b><small>Respond when customer needs change.</small></div></li><li><span>03</span><div><b>Founder decisions</b><small>Choose a direction, explain the trade-off.</small></div></li></ul><a href="#register" class="button button-dark" data-nav="register">I'm ready for the challenge <span>↗</span></a></div>
+    </section>
+
+    <section class="details section" id="details">
+      <div class="section-kicker"><span>04</span> / BEFORE YOU BOARD</div><div class="details-heading"><h2>Know before<br>you <em>go.</em></h2><p>Everything you need to get ready for the voyage. The specifics below are demo content and can be replaced with your official event details.</p></div>
+      <div class="details-grid"><div class="detail-card"><span class="detail-icon">⌁</span><small>THE FORMAT</small><h3>Two days, one journey</h3><p>Team-based founder simulation with discovery, prototyping, crisis rounds, and final pitches.</p></div><div class="detail-card"><span class="detail-icon">◷</span><small>THE TIMING</small><h3>08:30 – 16:30</h3><p>Demo schedule for both days. Registration desk opens before the first briefing.</p></div><div class="detail-card"><span class="detail-icon">⌖</span><small>THE LOCATION</small><h3>Your campus harbour</h3><p>Demo venue · Replace with your college name, building, and map link.</p></div><div class="detail-card"><span class="detail-icon">✧</span><small>THE CREW</small><h3>Teams of 4–5</h3><p>Bring curiosity, a willingness to collaborate, and the courage to test an idea.</p></div></div>
+    </section>
+
+    <section class="faq section">
+      <div><div class="section-kicker"><span>05</span> / COMMON QUESTIONS</div><h2>Before you<br>set <em>sail.</em></h2></div><div class="faq-list">
+        <details open><summary>Do I need a startup idea before the event?<span>+</span></summary><p>No. The event is designed to take you from a challenge to a tested concept. Bring curiosity, not a finished business plan.</p></details>
+        <details><summary>Can I participate without a technical background?<span>+</span></summary><p>Yes. Strong teams need research, design, storytelling, business thinking, and technical skills. A balanced crew beats a room full of identical skill sets.</p></details>
+        <details><summary>What should I bring?<span>+</span></summary><p>Bring a laptop if available, a charger, a notebook, and your willingness to learn. Official requirements will be confirmed by the organisers.</p></details>
+        <details><summary>Will there be prizes or certificates?<span>+</span></summary><p>Prize and certificate information is placeholder content. The organisers should replace this with the confirmed details before launch.</p></details>
+      </div>
+    </section>
+
+    <section class="register section" id="register">
+      <div class="register-sky"><div class="register-sun"></div><div class="register-sea"><span></span><span></span><span></span></div><svg class="register-ship" viewBox="0 0 180 110" aria-hidden="true"><path d="M24 76 L150 76 L129 98 L48 98 Z" fill="#103e58"/><path d="M83 14 L83 72 L38 72 Z" fill="#fff8e8"/><path d="M91 24 L91 72 L139 72 Z" fill="#f7b76b"/><path d="M79 10 L79 76" stroke="#103e58" stroke-width="5" stroke-linecap="round"/></svg></div>
+      <div class="register-content"><div class="section-kicker"><span>06</span> / YOUR STORY STARTS HERE</div><h2>The horizon<br>is <em>calling.</em></h2><p>Bring your questions. Find your crew. Leave with a new way to see problems—and the confidence to build something about them.</p><button class="button button-light" id="openRegistration">Register for the voyage <span>↗</span></button><small>DEMO EXPERIENCE · NO DATA IS SENT TO A SERVER</small></div>
+    </section>
+  </main>
+  <footer class="footer"><a href="#home" class="brand footer-brand" data-nav="home"><span class="brand-mark">BH</span><span>BEYOND THE<br><b>HORIZON</b></span></a><p>Built for the brave enough to begin.</p><div class="footer-links"><a href="#journey" data-nav="journey">The journey</a><a href="#details" data-nav="details">Details</a><a href="#register" data-nav="register">Register</a></div><span class="copyright">© 2026 BEYOND THE HORIZON · EVENT DEMO</span></footer>
+
+  <div class="modal-backdrop" id="registrationModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="registration-modal"><button class="modal-close" id="closeRegistration" aria-label="Close registration">×</button><span class="modal-eyebrow">YOUR VOYAGE STARTS HERE</span><h2 id="modalTitle">Join the <em>crew.</em></h2><p>Demo registration form. Entries are kept only in this browser session and are not sent to a server.</p>
+      <form id="registrationForm"><label>Full name<input name="name" required placeholder="Your name" autocomplete="name"></label><label>College email<input type="email" name="email" required placeholder="you@college.edu" autocomplete="email"></label><label>College / institution<input name="college" required placeholder="Where are you studying?"></label><label>What role sounds like you?<select name="role" required><option value="">Choose your compass</option><option>Builder / Developer</option><option>Designer / Creator</option><option>Researcher / Strategist</option><option>Pitcher / Storyteller</option><option>Still exploring</option></select></label><label class="checkbox-label"><input type="checkbox" required> I understand this is a demo registration and not an official submission.</label><button class="button button-dark submit-button" type="submit">Submit demo registration <span>↗</span></button><div class="form-message" id="formMessage" role="status"></div></form>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
